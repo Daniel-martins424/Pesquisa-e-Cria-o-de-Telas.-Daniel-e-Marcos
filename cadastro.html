@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <nav class="bg-blue-600 text-white p-4">
+        <h1 class="text-xl font-semibold">Cadastro de Produtos</h1>
+    </nav>
+
+    <div class="p-6 max-w-4xl mx-auto bg-white rounded-xl shadow">
+
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div>
+                <label class="font-medium">Nome do Produto</label>
+                <input class="w-full p-3 border rounded-lg" required>
+            </div>
+
+            <div>
+                <label class="font-medium">Categoria</label>
+                <select class="w-full p-3 border rounded-lg">
+                    <option>Eletrônicos</option>
+                    <option>Roupas</option>
+                    <option>Alimentos</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="font-medium">Código / SKU</label>
+                <input class="w-full p-3 border rounded-lg">
+            </div>
+
+            <div>
+                <label class="font-medium">Quantidade Inicial</label>
+                <input type="number" class="w-full p-3 border rounded-lg">
+            </div>
+
+            <div>
+                <label class="font-medium">Preço</label>
+                <input type="number" class="w-full p-3 border rounded-lg">
+            </div>
+
+            <div class="md:col-span-2">
+                <label class="font-medium">Descrição</label>
+                <textarea class="w-full p-3 border rounded-lg h-28"></textarea>
+            </div>
+
+        </form>
+
+       
+        <div class="flex gap-4 mt-6">
+
+            <button class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700">Salvar</button>
+            <button class="bg-gray-400 text-white px-6 py-3 rounded-lg hover:bg-gray-500">Limpar</button>
+            <button onclick="window.location.href='dashboard.html'" 
+               class="bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700">
+               Cancelar
+            </button>
+            
+        </div>
+
+    </div>
+
+</body>
+</html>

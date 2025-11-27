@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    
+    <nav class="bg-blue-600 text-white p-4 flex justify-between items-center">
+        <h1 class="text-xl font-semibold">Gerenciamento de Estoque</h1>
+
+       
+        <button 
+            class="md:hidden px-3 py-2 border border-white rounded"
+            onclick="document.getElementById('menu').classList.toggle('hidden')">
+            Menu
+        </button>
+
+        
+        <ul id="menu" class="flex gap-4 md:flex hidden md:flex-row flex-col mt-4 md:mt-0">
+            <li><a href="dashboard.html" class="hover:underline">Dashboard</a></li>
+            <li><a href="cadastro.html" class="hover:underline">Cadastro</a></li>
+            <li><a href="estoque.html" class="hover:underline font-semibold underline">Estoque</a></li>
+            <li><a href="index.html" class="hover:underline">Sair</a></li>
+        </ul>
+    </nav>
+
+    <div class="p-6">
+
+       
+        <input type="text" placeholder="Buscar produto..."
+               class="w-full p-3 rounded-lg border mb-4">
+
+        <div class="overflow-x-auto">
+            <table class="w-full bg-white rounded-lg shadow">
+                <thead class="bg-gray-200">
+                    <tr>
+                        <th class="p-3 text-left">Nome</th>
+                        <th class="p-3 text-left">Categoria</th>
+                        <th class="p-3 text-left">Quantidade</th>
+                        <th class="p-3 text-left">Preço</th>
+                        <th class="p-3 text-left">Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr class="border-b">
+                        <td class="p-3">Teclado Gamer</td>
+                        <td class="p-3">Eletrônicos</td>
+                        <td class="p-3 text-red-600 font-bold">3</td>
+                        <td class="p-3">R$ 150,00</td>
+                        <td class="p-3">
+                            <button onclick="window.location.href='cadastro.html'" class="text-blue-600 hover:underline">Editar</button> |
+                            <button onclick="alert('Excluir não implementado')" class="text-red-600 hover:underline">Excluir</button>
+                        </td>
+                    </tr>
+
+                    <tr class="border-b">
+                        <td class="p-3">Camiseta Azul</td>
+                        <td class="p-3">Vestuário</td>
+                        <td class="p-3">25</td>
+                        <td class="p-3">R$ 29,90</td>
+                        <td class="p-3">
+                            <button onclick="window.location.href='cadastro.html'" class="text-blue-600 hover:underline">Editar</button> |
+                            <button onclick="alert('Excluir não implementado')" class="text-red-600 hover:underline">Excluir</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>

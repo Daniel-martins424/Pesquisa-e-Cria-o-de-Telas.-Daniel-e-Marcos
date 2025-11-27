@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <nav class="bg-blue-600 text-white p-4 flex justify-between">
+        <h1 class="text-xl font-semibold">Sistema de Estoque</h1>
+        <ul class="flex gap-4">
+            <li><a href="dashboard.html" class="hover:underline">Dashboard</a></li>
+            <li><a href="cadastro.html" class="hover:underline">Cadastro</a></li>
+            <li><a href="estoque.html" class="hover:underline">Estoque</a></li>
+            <li><a href="index.html" class="hover:underline">Sair</a></li>
+        </ul>
+    </nav>
+    
+
+    
+    <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow text-center">
+            <h2 class="text-lg font-semibold">Produtos Cadastrados</h2>
+            <p class="text-3xl mt-2 font-bold text-blue-600">120</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow text-center">
+            <h2 class="text-lg font-semibold">Itens em Falta</h2>
+            <p class="text-3xl mt-2 font-bold text-red-600">8</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow text-center">
+            <h2 class="text-lg font-semibold">Movimentações Recentes</h2>
+            <p class="text-3xl mt-2 font-bold text-green-600">25</p>
+        </div>
+    </div>
+
+   
+    <div class="p-6">
+        <div class="bg-white p-6 rounded-xl shadow">
+            <h2 class="text-xl font-semibold mb-2">Avisos</h2>
+            <p>Bem-vindo ao painel! Aqui você encontra informações gerais sobre o seu estoque.</p>
+        </div>
+    </div>
+
+    <footer class="text-center p-4 text-gray-600">
+        © 2025 - Sistema de Estoque
+    </footer>
+
+</body>
+</html>

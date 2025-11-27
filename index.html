@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-sm">
+        <h1 class="text-2xl font-semibold text-center mb-6">Acesso ao Sistema</h1>
+
+        <form>
+            <label class="block mb-2 font-medium">Usuário ou E-mail</label>
+            <input type="text" class="w-full p-3 border rounded-lg focus:ring focus:ring-blue-300" required>
+
+            <label class="block mt-4 mb-2 font-medium">Senha</label>
+            <input type="password" class="w-full p-3 border rounded-lg focus:ring focus:ring-blue-300" required>
+
+            <button onclick="window.location.href='dashboard.html'" 
+              class="w-full bg-blue-600 text-white p-3 rounded-lg mt-6 hover:bg-blue-700">
+               Entrar
+            </button>
+
+
+            <a href="#" class="block text-center text-blue-600 mt-3 hover:underline">Esqueci minha senha</a>
+        </form>
+    </div>
+
+</body>
+</html>
